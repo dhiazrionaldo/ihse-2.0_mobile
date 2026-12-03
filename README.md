@@ -1,16 +1,27 @@
-# ihse
+# iHSE 2.0 Mobile
 
-A new Flutter project.
+The Flutter companion app for [iHSE 2.0](https://github.com/dhiazrionaldo/ihse-2.0). Field staff use it to check fire-protection readiness, report equipment damage and incidents, and see safety KPIs on their phone.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Login with a persistent session (`shared_preferences`)
+- Readiness dashboard with charts (Syncfusion) and progress indicators
+- Equipment, incident and unsafe-condition reporting through the iHSE REST API
+- Cached images, SVG assets, splash screen and launcher icons
 
-A few resources to get you started if this is your first Flutter project:
+## Tech stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter · Dart · http · Syncfusion Charts · percent_indicator · Google Fonts
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run
+
+```bash
+flutter pub get
+flutter run
+```
+
+Set the API base URL in the app config before running.
+
+## Author
+
+**Dhiaz Rionaldo**
